@@ -436,6 +436,7 @@ function renderUsers() {
             option_1_Btn.style.display = "none";
             option_2_Btn.style.display = "none";
             const count = Object.keys(folders).length;
+            if (count <= 1) return
             if (count > 1) {
                 option_3_Btn.style.display = "flex";
             } else {
