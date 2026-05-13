@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>StreamerSongList Viewer</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+
+  <div id="loadingScreen">
+    <div class="loadingContent">
+      <img class="loaderGif" src="./zuljaLoading.gif" alt="loading">
+      <div class="loadingText">로딩중...</div>
+    </div>
+  </div>
+
+  <div class="container">
+
+
+    <div class="sidebar">
+      <div class="titleRow">
+        <div class="title">Zuljanim</div>
+
+        <div class="buttonsRow">
+          <button id="refreshBtn" class="refreshBtn">
+            <i class="bi bi-arrow-clockwise"></i>
+          </button>
+          <button id="foldersBtn" class="foldersBtn">
+            <i class="bi bi-folder-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <input id="searchInput" class="search" placeholder="사용자 검색..." autocomplete="off">
+
+      <div id="users"></div>
+      <div id="contextMenu" class="contextMenu">
+        <button id="option_1_Btn">선택</button>
+        <button id="option_2_Btn">숨기기</button>
+        <button id="option_3_Btn">폴더로 옮기기</button>
+      </div>
+      <input type="color" id="folderColorPicker" hidden>
+
+      <div class="pagination">
+        <button id="first">«</button>
+        <button id="prev">이전</button>
+        <button id="next">다음</button>
+        <button id="last">»</button>
+      </div>
+
+      <div class="pageInfo" id="pageInfo"></div>
+    </div>
+
+    <div class="main">
+      <div id="history"></div>
+    </div>
+
+
+    <div id="toast"></div>
+
+    <div class="moveToFolders">
+      <div id="foldersBack">
+        <div id="foldersHeader"></div>
+        <div id="foldersList"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@jaames/iro@5"></script>
+</body>
+
+</html>
